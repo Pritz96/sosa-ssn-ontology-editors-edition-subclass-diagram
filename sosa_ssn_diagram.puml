@@ -19,14 +19,14 @@ ExecutionCollection <|-- ActuationCollection
 ExecutionCollection <|-- ObservationCollection
 Execution <|-- Observation
 class FeatureOfInterest
-class Property
-class Deployment
-class System
-class SampleCollection
-class Input
-class Output
-class Stimulus
 class Result
 class Stimulus
+class Stimulus
+class System
 class Deployment
+class Input
+class Deployment
+class SampleCollection
+class Property
+class Output
 @enduml
