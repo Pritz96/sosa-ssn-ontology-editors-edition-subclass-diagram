@@ -20,7 +20,7 @@ ExecutionCollection <|-- ObservationCollection
 Execution <|-- Observation
 class Stimulus
 class Result
+class SampleCollection
 class FeatureOfInterest
 class Deployment
-class SampleCollection
 @enduml
