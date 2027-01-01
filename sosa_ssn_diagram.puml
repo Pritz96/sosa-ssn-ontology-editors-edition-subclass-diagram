@@ -20,13 +20,13 @@ ExecutionCollection <|-- ObservationCollection
 Execution <|-- Observation
 class Stimulus
 class Deployment
-class Stimulus
-class FeatureOfInterest
-class Deployment
-class System
-class Input
-class Output
 class SampleCollection
-class Property
 class Result
+class FeatureOfInterest
+class Stimulus
+class Deployment
+class Input
+class Property
+class System
+class Output
 @enduml
