@@ -18,15 +18,15 @@ System <|-- Sensor
 ExecutionCollection <|-- ActuationCollection
 ExecutionCollection <|-- ObservationCollection
 Execution <|-- Observation
-class Stimulus
-class Deployment
-class SampleCollection
 class Result
-class FeatureOfInterest
-class Stimulus
-class Deployment
-class Input
 class Property
-class System
+class Deployment
+class Stimulus
+class FeatureOfInterest
+class SampleCollection
 class Output
+class System
+class Deployment
+class Stimulus
+class Input
 @enduml
